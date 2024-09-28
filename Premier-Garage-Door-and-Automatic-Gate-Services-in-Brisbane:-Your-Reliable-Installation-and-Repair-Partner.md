@@ -1,5 +1,3 @@
-<h1 dir="ltr" style="text-align: justify;">Premier Garage Door and Automatic Gate Services in Brisbane: Your Reliable Installation and Repair P</h1>
-
 <p style="text-align: justify;" dir="ltr">Garage doors and automatic gates are the first line of defense and a prime visible feature of your private home. For Brisbane&rsquo;s convenience and security, these fundamental elements must be kept up. Oz Automation is ready to offer expert solutions for storage door maintenance, installations, and automated gate upkeep in Brisbane, whether or not you are having troubles with your present-day machine or are planning a brand new installation.</p>
 <p style="text-align: justify;" dir="ltr">&nbsp;</p>
 <p style="text-align: center;"><a href="https://jpcdn.it/img/0124ef7e8a8451b843527d410bbfefbe.jpg" rel="nofollow noopener"><img src="https://jpcdn.it/img/small/0124ef7e8a8451b843527d410bbfefbe.jpg" border="0" alt="download3.jpg"></a></p>
